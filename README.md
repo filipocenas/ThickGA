@@ -1,4 +1,4 @@
-# Graph Thickness Approximation with Genetic Algorithms
+# Graph Thickness Approximation with Genetic Algorithm
 
 A Python script that uses **NetworkX** and **PyGAD** to approximate the **thickness** of a graph by partitioning its edges into planar subgraph layers.
 
